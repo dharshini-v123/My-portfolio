@@ -1,116 +1,306 @@
-<!DOCTYPE html><html lang="en"><head>
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Dharshini V | Portfolio</title>
-    
+
+    <title>Dharshini | Portfolio</title>
+
     <link rel="stylesheet" href="style.css">
-    
-</head><body><header>
-    <nav>
-        <a href="#home">Home</a>
-        <a href="#about">About</a>
-        <a href="#skills">Skills</a>
-        <a href="#projects">Projects</a>
-        <a href="#education">Education</a>
-        <a href="#contact">Contact</a>
-    </nav>
-</header>
+</head>
 
-<!-- Home -->
-<section id="home" class="home">
-    <div class="avatar">D</div>
+<body>
 
-    <h1>Hi, I'm Dharshini V</h1>
-    <h2>Software Tester</h2>
-
-    <a href="#projects" class="btn">View My Projects</a>
-    <a href="#contact" class="btn">Contact Me</a>
-    <a href="resume.pdf"class="btn"download>Download My Resume</a>
-</section>
-
-<!-- About -->
-<section id="about">
-    <h2>About Me</h2>
-
-    <p>
-        I am passionate about Software Testing and Debugging.
-        I focus on identifying bugs, testing website functionality,
-        and improving software quality.
-    </p>
-</section>
-
-<!-- Skills -->
-<section id="skills">
-    <h2>My Skills</h2>
-
-    <div class="skill-list">
-        <button>Python</button>
-        <button>HTML</button>
+    <!-- INTRO SCREEN -->
+    <div id="welcome-screen">
+        <h1>DHARSHINI</h1>
     </div>
-</section>
 
-<!-- Projects -->
-<section id="projects">
-    <h2>My Projects</h2>
 
-    <div class="project-card">
+    <!-- HEADER -->
+    <header>
 
-        <h3>Crowd Sourcing Civic Issues Reporting and Resolution System</h3>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#education">Education</a>
+            <a href="#blogs">Blogs</a>
+        <a href="#contact">Contact</a>
+        </nav>
 
-        <details>
-            <summary class="btn">View Project</summary>
+    </header>
+
+
+    <!-- HOME SECTION -->
+    <section id="home">
+
+        <div class="profile-circle">
+            <div class="profile-inner">
+                <span>D</span>
+            </div>
+        </div>
+        <h2 class="my-name">DHARSHINI</h2>
+
+        <h1>Hello,I Am In</h1>
+
+        <p>
+            B.Tech Information Technology Student |
+            Interested in Software Testing and Debugging
+        </p>
+
+        <a href="#about" class="btn">Explore More</a>
+
+    </section>
+
+
+    <!-- ABOUT SECTION -->
+    <section id="about">
+
+        <h2 class="section-title">About Me</h2>
+
+        <div class="about-content">
 
             <p>
-                A platform that helps citizens report civic issues
-                by uploading photos, descriptions and location details.
-                Users can track complaints and monitor their
-                resolution status.
-            </p>
-        </details>
+                I am Dharshini, currently pursuing my 3rd year
+                B.Tech Information Technology at Anand Institute
+                of Higher Technology.
 
+                I am interested in Software Testing and Debugging.
+                I enjoy learning new technologies, identifying
+                bugs and improving website functionality.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- SKILLS SECTION -->
+    <section id="skills">
+
+        <h2 class="section-title">My Skills</h2>
+
+        <div class="skills-container">
+
+            <div class="skill-box">Python</div>
+
+            <div class="skill-box">HTML</div>
+
+        </div>
+
+    </section>
+
+
+    <!-- PROJECTS SECTION -->
+    <section id="projects">
+
+        <h2 class="section-title">My Projects</h2>
+
+        <div class="project-card">
+
+            <h3>
+                Crowd Sourcing Civic Issues Reporting
+                and Resolution System
+            </h3>
+
+            <p>
+                A digital platform that helps citizens report
+                local public problems to government authorities
+                and track their resolution.
+            </p>
+
+            <br>
+
+            <button
+                id="project-button"
+                class="btn"
+                onclick="toggleProject()">
+
+                View Project
+
+            </button>
+
+            <div id="project-description" style="display: none;">
+
+                <br>
+
+                <p>
+                    This project provides a platform for citizens
+                    to report civic issues by uploading photos,
+                    descriptions and location details.
+
+                    Citizens can track the status of their
+                    complaints and know when the issues
+                    are resolved.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- EDUCATION SECTION -->
+    <section id="education">
+
+        <h2 class="section-title">Education</h2>
+
+        <div class="education-box">
+
+            <h3>B.Tech Information Technology</h3>
+
+            <p>Anand Institute of Higher Technology</p>
+
+            <p>Currently Pursuing 3rd Year</p>
+
+        </div>
+
+    </section>
+    <!-- BLOGS SECTION --><section id="blogs"><h2 class="section-title">My Blogs</h2>
+
+<p class="blog-intro">
+    Sharing my knowledge and thoughts about technology.
+</p>
+
+<div class="blogs-container">
+
+    <!-- BLOG 1 -->
+
+    <div class="blog-card">
+
+        <span class="blog-number">01</span>
+
+        <h3>Introduction to Software Testing</h3>
+
+        <p>
+            Software testing is an important process
+            in software development. It helps identify
+            errors, improve functionality and ensure
+            that applications work correctly.
+        </p>
+
+        <p>
+            Software testing helps verify whether
+            an application meets its requirements.
+            It improves software quality, reliability
+            and user experience.
+        </p>
+
+    </div>
+
+
+    <!-- BLOG 2 -->
+
+    <div class="blog-card">
+
+        <span class="blog-number">02</span>
+
+        <h3>Bug Detection and Debugging</h3>
+
+        <p>
+            Bugs are errors in software that can affect
+            application performance. Debugging helps
+            identify and fix these problems.
+        </p>
+
+        <p>
+            Bug detection is the process of finding
+            issues in an application. Debugging involves
+            understanding the cause of an error and
+            correcting it.
+        </p>
+
+        <p>
+            Both processes help improve software
+            quality and application reliability.
+        </p>
+
+    </div>
+
+</div>
+
+</section>
+
+
+    <!-- CONTACT SECTION -->
+    <section id="contact">
+
+        <h2 class="section-title">Get in Touch</h2>
+
+        <div class="contact-links">
+
+            <p>Email</p>
+
+            <a href="mailto:dharshinigayu123@gmail.com">
+                dharshinigayu123@gmail.com
+            </a>
+
+            <br>
+
+            <a href="https://www.linkedin.com/in/dharshini-v-03b809384/"
+               target="_blank">
+                LinkedIn
+            </a>
+
+            <br>
+
+            <a href="https://github.com/dharshini-v123"
+               target="_blank">
+                GitHub
+            </a>
+
+            <br>
+
+            <p>Phone: Add your contact number</p>
+
+        </div>
+
+    </section>
+
+
+
+
+<!-- RESUME SECTION -->
+<section id="resume">
+    <h2 class="section-title">My Resume</h2>
+
+    <div class="resume-container">
+        <a href="./Dharshini_Resume.pdf"
+           target="_blank"
+           class="btn">
+            View My Resume
+        </a>
     </div>
 </section>
 
-<!-- Education -->
-<section id="education">
-    <h2>Education</h2>
 
-    <p><strong>B.Tech – Information Technology</strong></p>
-    <p>Anand Institute of Higher Technology</p>
-    <p>Expected Graduation: 2027</p>
-</section>
+    <!-- FOOTER -->
+    <footer>
 
-<!-- Contact -->
-<section id="contact">
-    <h2>Contact Me</h2>
+        <p>
+            © <span id="year"></span> Dharshini.
+            All Rights Reserved.
+        </p>
 
-    <p>
-        Email:
-        <a href="mailto:dharshinigayu123@gmail.com">
-            dharshinigayu123@gmail.com
-        </a>
-    </p>
+    </footer>
 
-    <p>
-        LinkedIn:
-        <a href="https://www.linkedin.com/in/dharshini-v-03b809384/"
-           target="_blank">
-            Visit Profile
-        </a>
-    </p>
 
-    <p>
-        GitHub:
-        <a href="https://github.com/dharshini-v123"
-           target="_blank">
-            Visit GitHub
-        </a>
-    </p>
-</section>
+    <!-- BACK TO TOP BUTTON -->
+    <button id="backToTop" onclick="scrollToTop()">
 
-<footer>
-    <p>© 2026 Dharshini V. All Rights Reserved.</p>
-</footer>
+        ↑
+
+    </button>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
 
 </body>
+
 </html>
+
