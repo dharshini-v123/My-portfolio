@@ -1,0 +1,504 @@
+From: <Saved by Blink>
+Snapshot-Content-Location: https://dharshini-v123.github.io/My-portfolio/
+Subject: Dharshini | Portfolio
+Date: Sat, 12 Dec 2026 11:23:35 +0530
+MIME-Version: 1.0
+Content-Type: multipart/related;
+	type="text/html";
+	boundary="----MultipartBoundary--JTiq68wNQofnwImQIWu5mkRJrLZ4EW6RIb77rdOT97----"
+
+
+------MultipartBoundary--JTiq68wNQofnwImQIWu5mkRJrLZ4EW6RIb77rdOT97----
+Content-Type: text/html
+Content-ID: <frame-CFB22BB0332CF2FAE9081D01DE38686C@mhtml.blink>
+Content-Transfer-Encoding: binary
+Content-Location: https://dharshini-v123.github.io/My-portfolio/
+
+<!DOCTYPE html><html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dharshini | Portfolio</title>
+
+    <link rel="stylesheet" href="https://dharshini-v123.github.io/My-portfolio/style.css">
+</head>
+
+<body>
+
+    <!-- INTRO SCREEN -->
+    <div id="welcome-screen">
+        <h1>DHARSHINI</h1>
+    </div>
+
+
+    <!-- HEADER -->
+    <header>
+
+        <nav>
+            <a href="https://dharshini-v123.github.io/My-portfolio/#home">Home</a>
+            <a href="https://dharshini-v123.github.io/My-portfolio/#about">About</a>
+            <a href="https://dharshini-v123.github.io/My-portfolio/#skills">Skills</a>
+            <a href="https://dharshini-v123.github.io/My-portfolio/#projects">Projects</a>
+            <a href="https://dharshini-v123.github.io/My-portfolio/#education">Education</a>
+            <a href="https://dharshini-v123.github.io/My-portfolio/#blogs">Blogs</a>
+        <a href="https://dharshini-v123.github.io/My-portfolio/#contact">Contact</a>
+        </nav>
+
+    </header>
+
+
+    <!-- HOME SECTION -->
+    <section id="home">
+
+        <div class="profile-circle">
+            <div class="profile-inner">
+                <span>D</span>
+            </div>
+        </div>
+        <h2 class="my-name">DHARSHINI</h2>
+
+        <h1>Hello,I Am In</h1>
+
+        <p>
+            B.Tech Information Technology Student |
+            Interested in Software Testing and Debugging
+        </p>
+
+        <a href="https://dharshini-v123.github.io/My-portfolio/#about" class="btn">Explore More</a>
+
+    </section>
+
+
+    <!-- ABOUT SECTION -->
+    <section id="about">
+
+        <h2 class="section-title">About Me</h2>
+
+        <div class="about-content">
+
+            <p>
+                I am Dharshini, currently pursuing my 3rd year
+                B.Tech Information Technology at Anand Institute
+                of Higher Technology.
+
+                I am interested in Software Testing and Debugging.
+                I enjoy learning new technologies, identifying
+                bugs and improving website functionality.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- SKILLS SECTION -->
+    <section id="skills">
+
+        <h2 class="section-title">My Skills</h2>
+
+        <div class="skills-container">
+
+            <div class="skill-box">Python</div>
+
+            <div class="skill-box">HTML</div>
+
+        </div>
+
+    </section>
+
+
+    <!-- PROJECTS SECTION -->
+    <section id="projects">
+
+        <h2 class="section-title">My Projects</h2>
+
+        <div class="project-card">
+
+            <h3>
+                Crowd Sourcing Civic Issues Reporting
+                and Resolution System
+            </h3>
+
+            <p>
+                A digital platform that helps citizens report
+                local public problems to government authorities
+                and track their resolution.
+            </p>
+
+            <br>
+
+            <button id="project-button" class="btn">
+
+                View Project
+
+            </button>
+
+            <div id="project-description" style="display: none;">
+
+                <br>
+
+                <p>
+                    This project provides a platform for citizens
+                    to report civic issues by uploading photos,
+                    descriptions and location details.
+
+                    Citizens can track the status of their
+                    complaints and know when the issues
+                    are resolved.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- EDUCATION SECTION -->
+    <section id="education">
+
+        <h2 class="section-title">Education</h2>
+
+        <div class="education-box">
+
+            <h3>B.Tech Information Technology</h3>
+
+            <p>Anand Institute of Higher Technology</p>
+
+            <p>Currently Pursuing 3rd Year</p>
+
+        </div>
+
+    </section>
+    <!-- BLOGS SECTION --><section id="blogs"><h2 class="section-title">My Blogs</h2>
+
+<p class="blog-intro">
+    Sharing my knowledge and thoughts about technology.
+</p>
+
+<div class="blogs-container">
+
+    <!-- BLOG 1 -->
+
+    <div class="blog-card">
+
+        <span class="blog-number">01</span>
+
+        <h3>Introduction to Software Testing</h3>
+
+        <p>
+            Software testing is an important process
+            in software development. It helps identify
+            errors, improve functionality and ensure
+            that applications work correctly.
+        </p>
+
+        <p>
+            Software testing helps verify whether
+            an application meets its requirements.
+            It improves software quality, reliability
+            and user experience.
+        </p>
+
+    </div>
+
+
+    <!-- BLOG 2 -->
+
+    <div class="blog-card">
+
+        <span class="blog-number">02</span>
+
+        <h3>Bug Detection and Debugging</h3>
+
+        <p>
+            Bugs are errors in software that can affect
+            application performance. Debugging helps
+            identify and fix these problems.
+        </p>
+
+        <p>
+            Bug detection is the process of finding
+            issues in an application. Debugging involves
+            understanding the cause of an error and
+            correcting it.
+        </p>
+
+        <p>
+            Both processes help improve software
+            quality and application reliability.
+        </p>
+
+    </div>
+
+</div>
+
+</section>
+
+
+    <!-- CONTACT SECTION -->
+    <section id="contact">
+
+        <h2 class="section-title">Get in Touch</h2>
+
+        <div class="contact-links">
+
+            <p>Email</p>
+
+            <a href="mailto:dharshinigayu123@gmail.com">
+                dharshinigayu123@gmail.com
+            </a>
+
+            <br>
+
+            <a href="https://www.linkedin.com/in/dharshini-v-03b809384/" target="_blank">
+                LinkedIn
+            </a>
+
+            <br>
+
+            <a href="https://github.com/dharshini-v123" target="_blank">
+                GitHub
+            </a>
+
+            <br>
+
+            <p>Phone: Add your contact number</p>
+
+        </div>
+
+    </section>
+
+
+
+
+<!-- RESUME SECTION -->
+<section id="resume">
+    <h2 class="section-title">My Resume</h2>
+
+    <div class="resume-container">
+        <a href="https://dharshini-v123.github.io/My-portfolio/Dharshini_Resume.pdf" target="_blank" class="btn">
+            View My Resume
+        </a>
+    </div>
+</section>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <p>
+            © <span id="year"></span> Dharshini.
+            All Rights Reserved.
+        </p>
+
+    </footer>
+
+
+    <!-- BACK TO TOP BUTTON -->
+    <button id="backToTop">
+
+        ↑
+
+    </button>
+
+
+    <!-- JAVASCRIPT -->
+    
+
+
+
+
+
+</body></html>
+------MultipartBoundary--JTiq68wNQofnwImQIWu5mkRJrLZ4EW6RIb77rdOT97----
+Content-Type: text/css
+Content-Transfer-Encoding: binary
+Content-Location: https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap
+
+@charset "utf-8";
+
+@font-face { font-family: Poppins; font-style: normal; font-weight: 300; font-display: swap; src: url("https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLDz8Z11lFd2JQEl8qw.woff2") format("woff2"); unicode-range: U+900-97F, U+1CD0-1CF4, U+1CF7-1CF9, U+200C-200D, U+20A8, U+20B9, U+20F0, U+25CC, U+A830-A839, U+A8E0-A8FF, U+11B00-11B0A; }
+
+@font-face { font-family: Poppins; font-style: normal; font-weight: 300; font-display: swap; src: url("https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLDz8Z1JlFd2JQEl8qw.woff2") format("woff2"); unicode-range: U+100-2BA, U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+
+@font-face { font-family: Poppins; font-style: normal; font-weight: 300; font-display: swap; src: url("https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLDz8Z1xlFd2JQEk.woff2") format("woff2"); unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+
+@font-face { font-family: Poppins; font-style: normal; font-weight: 400; font-display: swap; src: url("https://fonts.gstatic.com/s/poppins/v24/pxiEyp8kv8JHgFVrJJbecnFHGPezSQ.woff2") format("woff2"); unicode-range: U+900-97F, U+1CD0-1CF4, U+1CF7-1CF9, U+200C-200D, U+20A8, U+20B9, U+20F0, U+25CC, U+A830-A839, U+A8E0-A8FF, U+11B00-11B0A; }
+
+@font-face { font-family: Poppins; font-style: normal; font-weight: 400; font-display: swap; src: url("https://fonts.gstatic.com/s/poppins/v24/pxiEyp8kv8JHgFVrJJnecnFHGPezSQ.woff2") format("woff2"); unicode-range: U+100-2BA, U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+
+@font-face { font-family: Poppins; font-style: normal; font-weight: 400; font-display: swap; src: url("https://fonts.gstatic.com/s/poppins/v24/pxiEyp8kv8JHgFVrJJfecnFHGPc.woff2") format("woff2"); unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+
+@font-face { font-family: Poppins; font-style: normal; font-weight: 500; font-display: swap; src: url("https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLGT9Z11lFd2JQEl8qw.woff2") format("woff2"); unicode-range: U+900-97F, U+1CD0-1CF4, U+1CF7-1CF9, U+200C-200D, U+20A8, U+20B9, U+20F0, U+25CC, U+A830-A839, U+A8E0-A8FF, U+11B00-11B0A; }
+
+@font-face { font-family: Poppins; font-style: normal; font-weight: 500; font-display: swap; src: url("https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLGT9Z1JlFd2JQEl8qw.woff2") format("woff2"); unicode-range: U+100-2BA, U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+
+@font-face { font-family: Poppins; font-style: normal; font-weight: 500; font-display: swap; src: url("https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLGT9Z1xlFd2JQEk.woff2") format("woff2"); unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+
+@font-face { font-family: Poppins; font-style: normal; font-weight: 600; font-display: swap; src: url("https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLEj6Z11lFd2JQEl8qw.woff2") format("woff2"); unicode-range: U+900-97F, U+1CD0-1CF4, U+1CF7-1CF9, U+200C-200D, U+20A8, U+20B9, U+20F0, U+25CC, U+A830-A839, U+A8E0-A8FF, U+11B00-11B0A; }
+
+@font-face { font-family: Poppins; font-style: normal; font-weight: 600; font-display: swap; src: url("https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLEj6Z1JlFd2JQEl8qw.woff2") format("woff2"); unicode-range: U+100-2BA, U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+
+@font-face { font-family: Poppins; font-style: normal; font-weight: 600; font-display: swap; src: url("https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLEj6Z1xlFd2JQEk.woff2") format("woff2"); unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+
+@font-face { font-family: Poppins; font-style: normal; font-weight: 700; font-display: swap; src: url("https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLCz7Z11lFd2JQEl8qw.woff2") format("woff2"); unicode-range: U+900-97F, U+1CD0-1CF4, U+1CF7-1CF9, U+200C-200D, U+20A8, U+20B9, U+20F0, U+25CC, U+A830-A839, U+A8E0-A8FF, U+11B00-11B0A; }
+
+@font-face { font-family: Poppins; font-style: normal; font-weight: 700; font-display: swap; src: url("https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLCz7Z1JlFd2JQEl8qw.woff2") format("woff2"); unicode-range: U+100-2BA, U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+
+@font-face { font-family: Poppins; font-style: normal; font-weight: 700; font-display: swap; src: url("https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLCz7Z1xlFd2JQEk.woff2") format("woff2"); unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+------MultipartBoundary--JTiq68wNQofnwImQIWu5mkRJrLZ4EW6RIb77rdOT97----
+Content-Type: text/css
+Content-Transfer-Encoding: binary
+Content-Location: https://dharshini-v123.github.io/My-portfolio/style.css
+
+@charset "utf-8";
+
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
+
+* { margin: 0px; padding: 0px; box-sizing: border-box; scroll-behavior: smooth; }
+
+:root { --black: #100d0b; --dark: #19130f; --brown: #4b3025; --light-brown: #8b624b; --gold: #d2ad78; --white: #f5eee7; }
+
+body { font-family: Poppins, sans-serif; background: var(--black); color: var(--white); overflow-x: hidden; }
+
+#welcome-screen { position: fixed; inset: 0px; background: rgb(16, 13, 11); display: flex; justify-content: center; align-items: center; z-index: 9999; transition: opacity 0.8s, visibility 0.8s; }
+
+#welcome-screen h1 { color: var(--gold); font-size: 45px; letter-spacing: 8px; animation: 1.5s ease 0s 1 normal none running introText; }
+
+#welcome-screen.hide { opacity: 0; visibility: hidden; }
+
+@keyframes introText { 
+  0% { opacity: 0; transform: translateY(30px); letter-spacing: 15px; }
+  100% { opacity: 1; transform: translateY(0px); letter-spacing: 8px; }
+}
+
+header { position: sticky; top: 0px; width: 100%; padding: 18px 8%; background: rgba(25, 19, 15, 0.96); display: flex; justify-content: space-between; align-items: center; z-index: 1000; border-bottom: 1px solid rgb(73, 52, 38); backdrop-filter: blur(10px); }
+
+.logo { font-size: 30px; font-weight: 700; color: var(--gold); }
+
+nav { display: flex; gap: 25px; }
+
+nav a { color: var(--white); text-decoration: none; font-size: 13px; transition: 0.3s; }
+
+nav a:hover { color: var(--gold); }
+
+section { padding: 100px 10%; scroll-margin-top: 75px; }
+
+.section-title { text-align: center; font-size: 34px; color: var(--gold); margin-bottom: 45px; position: relative; }
+
+.section-title::after { content: ""; display: block; width: 55px; height: 3px; background: var(--gold); margin: 12px auto; border-radius: 10px; }
+
+#home { min-height: 90vh; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; background: radial-gradient(circle, rgb(56, 37, 27), rgb(16, 13, 11) 70%); }
+
+.profile-circle { width: 180px; height: 180px; border: 3px solid var(--gold); border-radius: 50%; display: flex; justify-content: center; align-items: center; padding: 8px; margin-bottom: 30px; box-shadow: rgba(210, 173, 120, 0.267) 0px 0px 20px; animation: 3s ease-in-out 0s infinite normal none running floating, 3s ease-in-out 0s infinite alternate none running glow; }
+
+.profile-inner { width: 100%; height: 100%; border: 2px solid var(--gold); border-radius: 50%; background: linear-gradient(135deg, rgb(104, 68, 47), rgb(33, 21, 15)); display: flex; justify-content: center; align-items: center; }
+
+.profile-inner span { font-size: 85px; font-weight: 600; color: var(--gold); }
+
+@keyframes floating { 
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-12px); }
+}
+
+@keyframes glow { 
+  0% { box-shadow: rgba(210, 173, 120, 0.267) 0px 0px 12px; }
+  100% { box-shadow: rgba(210, 173, 120, 0.6) 0px 0px 35px; }
+}
+
+#home h1 { font-size: 40px; margin-bottom: 12px; }
+
+#home h1 span { color: var(--gold); }
+
+#home p { color: rgb(199, 182, 167); font-size: 15px; margin-bottom: 28px; max-width: 650px; }
+
+.btn { display: inline-block; padding: 12px 28px; background: var(--brown); color: var(--white); border: 1px solid var(--gold); border-radius: 30px; text-decoration: none; font-family: inherit; font-size: 14px; cursor: pointer; transition: 0.4s; }
+
+.btn:hover { background: var(--gold); color: var(--black); transform: translateY(-5px); box-shadow: rgba(210, 173, 120, 0.333) 0px 5px 20px; }
+
+#about { background: rgb(25, 19, 15); }
+
+.about-content { max-width: 800px; margin: auto; text-align: center; color: rgb(208, 192, 179); line-height: 2; padding: 30px; background: rgb(36, 26, 20); border-radius: 15px; border: 1px solid rgb(81, 59, 44); }
+
+.skills-container { display: flex; justify-content: center; flex-wrap: wrap; gap: 25px; }
+
+.skill-box { min-width: 160px; padding: 25px 35px; text-align: center; background: rgb(36, 26, 20); border: 1px solid rgb(117, 83, 59); border-radius: 12px; color: var(--gold); font-size: 18px; transition: 0.4s; }
+
+.skill-box:hover { transform: translateY(-10px); background: var(--brown); box-shadow: rgba(0, 0, 0, 0.4) 0px 8px 25px; }
+
+#projects { background: rgb(25, 19, 15); }
+
+.project-card { max-width: 750px; margin: auto; padding: 35px; background: rgb(36, 26, 20); border: 1px solid rgb(117, 83, 59); border-radius: 15px; text-align: center; transition: 0.4s; }
+
+.project-card:hover { transform: translateY(-8px); box-shadow: rgba(0, 0, 0, 0.4) 0px 10px 30px; }
+
+.project-card h3 { color: var(--gold); margin-bottom: 18px; font-size: 21px; }
+
+.project-card p { color: rgb(199, 182, 167); line-height: 1.9; }
+
+.education-box { max-width: 650px; margin: auto; padding: 30px; background: rgb(36, 26, 20); border-left: 4px solid var(--gold); border-radius: 12px; transition: 0.3s; }
+
+.education-box:hover { transform: translateX(8px); }
+
+.education-box h3 { color: var(--gold); margin-bottom: 12px; }
+
+#contact { background: rgb(25, 19, 15); text-align: center; }
+
+.contact-links { line-height: 2.5; }
+
+.contact-links p { color: rgb(199, 182, 167); }
+
+.contact-links a { display: inline-block; color: var(--gold); text-decoration: none; transition: 0.3s; }
+
+.contact-links a:hover { color: white; transform: translateX(5px); }
+
+.resume-container { text-align: center; }
+
+footer { text-align: center; padding: 25px; background: rgb(16, 13, 11); border-top: 1px solid rgb(73, 52, 38); color: rgb(168, 149, 134); font-size: 13px; }
+
+.reveal { opacity: 0; transform: translateY(40px); transition: opacity 0.8s, transform 0.8s; }
+
+.reveal.show { opacity: 1; transform: translateY(0px); }
+
+#backToTop { position: fixed; bottom: 25px; right: 25px; width: 48px; height: 48px; border: 1px solid var(--gold); border-radius: 50%; background: var(--brown); color: var(--gold); font-size: 25px; cursor: pointer; display: none; z-index: 999; transition: 0.3s; }
+
+#backToTop:hover { background: var(--gold); color: var(--black); transform: translateY(-5px); }
+
+@media (max-width: 768px) {
+  header { flex-direction: column; gap: 15px; padding: 15px 5%; }
+  nav { justify-content: center; flex-wrap: wrap; gap: 12px 18px; }
+  nav a { font-size: 12px; }
+  section { padding: 75px 7%; }
+  #home { min-height: 85vh; }
+  #home h1 { font-size: 30px; }
+  #home p { font-size: 13px; }
+  .profile-circle { width: 150px; height: 150px; }
+  .profile-inner span { font-size: 70px; }
+  .section-title { font-size: 28px; }
+  .project-card { padding: 23px; }
+  .project-card h3 { font-size: 18px; }
+  .about-content { padding: 22px; font-size: 14px; }
+  #welcome-screen h1 {
+  font-size: 30px; letter-spacing: 5px;
+  & #blogs { background: rgb(16, 13, 11); }
+  & .blog-intro { text-align: center; color: rgb(199, 182, 167); margin-top: -20px; margin-bottom: 40px; }
+  & .blogs-container { display: grid; grid-template-columns: repeat(3, 1fr); gap: 25px; }
+  & .blog-card { background: rgb(36, 26, 20); border: 1px solid rgb(117, 83, 59); border-radius: 15px; padding: 28px; transition: 0.4s; }
+  & .blog-card:hover { transform: translateY(-10px); box-shadow: rgba(0, 0, 0, 0.4) 0px 10px 30px; border-color: rgb(210, 173, 120); }
+  & .blog-number { color: rgb(210, 173, 120); font-size: 14px; letter-spacing: 3px; }
+  & .blog-card h3 { color: rgb(210, 173, 120); margin: 15px 0px; font-size: 19px; }
+  & .blog-card p { color: rgb(199, 182, 167); font-size: 13px; line-height: 1.9; margin-bottom: 20px; }
+  & .blog-content { display: none; margin-top: 20px; border-top: 1px solid rgb(117, 83, 59); padding-top: 15px; }
+  @media (max-width: 768px) {
+  & .blogs-container { grid-template-columns: 1fr; }
+  & .blog-card { padding: 25px; }
+}
+  & .my-name { color: rgb(210, 173, 120); font-size: 35px; letter-spacing: 5px; margin-bottom: 10px; }
+  & #resume { background: rgb(16, 13, 11); text-align: center; padding: 80px 20px; }
+  & .resume-container { margin-top: 30px; }
+  & .resume-container .btn { display: inline-block; padding: 14px 30px; background: rgb(196, 154, 108); color: rgb(16, 13, 11); text-decoration: none; font-size: 16px; font-weight: bold; border-radius: 6px; border: 1px solid rgb(210, 173, 120); transition: 0.3s; }
+  & .resume-container .btn:hover { background: transparent; color: rgb(210, 173, 120); transform: translateY(-4px); box-shadow: rgba(210, 173, 120, 0.4) 0px 0px 15px; }
+}
+}
+------MultipartBoundary--JTiq68wNQofnwImQIWu5mkRJrLZ4EW6RIb77rdOT97------
